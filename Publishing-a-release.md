@@ -1,8 +1,8 @@
 # Introduction
 
-A sprint release candidate is a Github release that is published before the team meeting at the end of a sprint, showcasing the value increments added during the sprint.
+A sprint release candidate is a Github release that is prepared before the team meeting at the end of a sprint, showcasing the value increments added during the sprint.
 
-A sprint release is a Github release that is published after the team meeting at the end of a sprint, usually matching the sprint release candidate but can be different to it.
+A sprint release is a Github release that is published during the team meeting at the end of a sprint, usually matching the sprint release candidate but can be different to it.
 
 # Building a release
 
