@@ -3,7 +3,7 @@
 ## Documentation
 - [[User Documentation]]
 - [[Build Documentation]]
-- [[Architecture Documentation]]
+- [[Design Documentation]]
 
 ## Team Processes
 - [[Publishing a release]]
