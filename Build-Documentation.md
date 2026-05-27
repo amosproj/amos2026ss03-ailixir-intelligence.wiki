@@ -6,6 +6,8 @@ This page explains how to get the project running.
 
 - Node.js (LTS recommended)
 - npm
+
+(Optional)
 - Expo CLI 
 - Xcode if you want to run on iOS
 - Android Studio and the Android SDK if you want to run on Android
