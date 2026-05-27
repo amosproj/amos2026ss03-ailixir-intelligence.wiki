@@ -1,1 +1,13 @@
-Welcome to the amos2026ss03-ailixir-intelligence wiki!
+Welcome to the project wiki! This wiki contains the main project documentation, development processes, and team guidelines used throughout the Scrum Team Simulation.
+
+## Documentation
+- [[User Documentation]]: Guides for end users on how to install, use, and interact with the application.
+
+- [[Build Documentation]]: Instructions for setting up the development environment, building the project, and running the application locally.
+
+- [[Architecture Documentation]]: Overview of the system architecture, design decisions, technologies used, and project structure.
+
+## Team Processes
+- [[Publishing a release]]: Steps and conventions for preparing and publishing a new project release.
+
+- [[Issues, peer reviews and pull requests]]: Workflow guidelines for issue tracking, code reviews, branching, and pull request management.
