@@ -12,7 +12,7 @@ AIlixir Intelligence is an AI-powered mobile application that transforms unstruc
 
 ### Database Tier
 - Cloud Firestore: User-specific data storage of the frontend app (e.g. chat history, ...)
-- Vector DB: Storage of backend data (e.g. from RAG, extracted data from OCR, knowledge graphs, ...). Options include MongoDB and Vertex AI Feature Store
+- Vector DB: Storage of backend data (e.g. from RAG, extracted data from OCR, knowledge graphs, ...).
 
 ### AI Tier
 - OCR models: Data extraction from documents with Google Document AI or open source options such as PaddleOCR and QwenOCR
