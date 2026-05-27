@@ -1,3 +1,7 @@
+# User Documentation
+
+AIlixir Intelligence transforms unstructured documents into connected, actionable knowledge. Users can upload or scan documents (e.g., medical reports, invoices), from which the system extracts domain-specific, meaningful data fields and organises them into a personalised knowledge base. An AI-powered voice/chat interface enables users to ask precise, context-aware questions and better understand their personal documents, as well as relationships and developments across their document history. At its core, the platform is designed to be domain-agnostic and configurable for a wide range of use cases.
+
 ## Key Screens (quick walkthrough)
 
 #### **Login/ Sign Up Screen** 
