@@ -26,7 +26,8 @@ Create and continue LLM conversations about the imported documents.
 Scan new documents or pick them from your phone's storage. Uploading selected documents will automatically trigger a knowledge extraction process where the system adds information from the uploaded documents to your knowledge base. The extraction status is displayed on each document.
 
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/d1d6d4f7-a125-4c3e-8d4a-3c1c56919c75" />
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/36a5eb20-7799-4f4d-83df-b07ee3d1c7dc" />
+<img width="300" alt="598808454-36a5eb20-7799-4f4d-83df-b07ee3d1c7dc" src="https://github.com/user-attachments/assets/75fb5e8e-6a51-46be-9ace-0b934831f693" />
+
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/02cbeec0-2ab8-4885-b459-862dd8771ab3" />
 
 
