@@ -32,7 +32,7 @@ This document describes how the Ailixir frontend is structured.
 | Firebase Auth | User identity and session state |
 | Firebase client SDK | Auth listener and sign-in/out flows |
 
-## Repository layout
+## Frontend Repository layout
 
 ```text
 src/
