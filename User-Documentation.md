@@ -1,35 +1,37 @@
 ## Key Screens (quick walkthrough)
 
-**Login/ Sign Up Screen** 
+#### **Login/ Sign Up Screen** 
 
-Create a user or log in to use the app's functionality  
+Create a user or log in to use the app's functionality
+
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/d72ae6f8-059b-44f2-ae4e-ecec8f3e98c1" />
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/92dcf507-faf4-4c85-bd3e-099e413a3373" />
 
 
 
-**Home / Dashboard** 
+#### **Home / Dashboard** 
 
 Access quick actions (`New Chat`, `Documents`), recent chats.
 
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/d7b3a9bc-622d-4053-b8d9-e9fac9825960" />
 
-**Chats** 
+#### **Chats** 
 
-create and continue LLM conversations about the imported documents.
+Create and continue LLM conversations about the imported documents.
 
 (still in implementation)
 
-**Documents** 
+#### **Documents** 
 
-Scan new documents or pick them from the documents library, upload them and extract the knowledge graph to use in your chats.
+Scan new documents or pick them from your phone's storage. Uploading selected documents will automatically trigger a knowledge extraction process where the system adds information from the uploaded documents to your knowledge base. The extraction status is displayed on each document.
+
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/d1d6d4f7-a125-4c3e-8d4a-3c1c56919c75" />
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/36a5eb20-7799-4f4d-83df-b07ee3d1c7dc" />
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/02cbeec0-2ab8-4885-b459-862dd8771ab3" />
 
 
 
-**Settings** 
+#### **Settings** 
 
 Show your account information or logout.
 
