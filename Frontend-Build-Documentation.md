@@ -41,6 +41,9 @@ npm run start
 
 Use the Expo developer tools to open the app on a simulator, emulator, or physical device.
 
+- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
+- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
+
 ## Build and verify the code
 
 Before sharing changes, run the checks the repository expects:
@@ -58,3 +61,9 @@ npm run ios
 npm run android
 ```
 
+## Learn more
+
+To learn more about developing your project with Expo, look at the following resources:
+
+- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
+- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
