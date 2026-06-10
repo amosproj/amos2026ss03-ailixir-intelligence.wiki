@@ -5,7 +5,7 @@ Welcome to the project wiki! This wiki contains the main project documentation, 
 
 - [[Build Documentation]]: Instructions for setting up the development environment, building the project, and running the application locally.
 
-- [[Architecture Documentation]]: Overview of the system architecture, design decisions, technologies used, and project structure.
+- [[Design Documentation]]: Overview of the system architecture, design decisions, technologies used, and project structure.
 
 ## Team Processes
 - [[Publishing a release]]: Steps and conventions for preparing and publishing a new project release.
