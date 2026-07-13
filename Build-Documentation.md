@@ -69,6 +69,35 @@ Components follow Atomic Design, organized into three layers:
 
 
 ---
+
+# Firebase Cloud Functions
+The project uses Firebase Cloud Functions to securely proxy ElevenLabs API calls. The functions are defined in `functions/src/index.ts` and deployed via:
+```bash
+cd functions
+firebase deploy #for installation of firebase CLI, visit https://firebase.google.com/docs/cli?hl=de
+```
+
+**Functions**
+
+- `getSignedUrlFn` _Returns a signed URL for ElevenLabs Conversational AI_
+- `getWebrtcToken` _Returns a WebRTC token for ElevenLabs voice chat_
+
+Both functions are HTTP-callable (onCall) and require Firebase Authentication. Unauthenticated requests are rejected with an unauthenticated error.
+
+**How it works**
+1. Client calls the function via Firebase SDK (with a valid Firebase Auth token)
+2. Function validates authentication via request.auth
+3. If authenticated, the function calls the ElevenLabs API using a stored API key
+4. The signed URL / token is returned to the client
+
+
+The ElevenLabs API key is stored as a Firebase secret (https://firebase.google.com/docs/functions/config-env#secret-manager) (ELEVENLABS_API_KEY) and is never exposed to the client. The agent ID is configured via the ELEVENLABS_AGENT_ID environment variable.
+
+| Variable | Type | Description |
+|---|---|---|
+| ELEVENLABS_API_KEY | Secret | ElevenLabs API key (stored in Secret Manager) |
+| ELEVENLABS_AGENT_ID | Env var | ElevenLabs Conversational AI agent ID |
+
 ---
 
 # Backend Build Documentation
