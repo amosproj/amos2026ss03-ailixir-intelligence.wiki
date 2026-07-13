@@ -4,6 +4,7 @@
 - [[User Documentation]]
 - [[Build Documentation]]
 - [[Design Documentation]]
+- [[Visualising the Knowledge Graph]]
 
 ## Team Processes
 - [[Publishing a release]]
