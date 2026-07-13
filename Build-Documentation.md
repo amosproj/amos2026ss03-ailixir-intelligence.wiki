@@ -3,71 +3,68 @@
 This page explains how to get the project running.
 
 ## What you need installed
+- [Node.js](https://nodejs.org/) (v18+, LTS recommended)
+- npm (included with Node.js)
 
-- Node.js (LTS recommended)
-- npm
-
-(Optional)
-- Xcode if you want to run on iOS
-- Android Studio and the Android SDK if you want to run on Android
+**For running on a platform:**
+- [Xcode](https://developer.apple.com/xcode/) (iOS simulator)
+- [Android Studio](https://developer.android.com/studio) + Android SDK (Android emulator)
 
 ## Clone the project
-
 ```bash
 git clone git@github.com:amosproj/amos2026ss03-ailixir-intelligence.git
-cd frontend/ailixir
+cd frontend/ailixir # If you already have the workspace open, just make sure your terminal is inside frontend/ailixir.
+npm install # Install dependencies
 ```
+**Build and run**
 
-If you already have the workspace open, just make sure your terminal is inside `frontend/ailixir`.
-
-## Install dependencies
+This project uses [development builds](https://docs.expo.dev/develop/development-builds/introduction/) instead of Expo Go. The first startup of the simulator might therefore take a while.
 
 ```bash
-npm install
+npm run ios   # or npm run android
 ```
+Open the app in:
+- iOS simulator (https://docs.expo.dev/workflow/ios-simulator/) (requires Xcode)
+- Android emulator (https://docs.expo.dev/workflow/android-studio-emulator/) (requires Android Studio)
 
-This installs the JavaScript dependencies needed for Expo, Tamagui, Firebase, and the app screens under `src/app/`.
-
-## Start the app locally
-
-```bash
-npx expo start -c
-```
-
-You can also use the package script:
-
-```bash
-npm run start
-```
-
-Use the Expo developer tools to open the app on a simulator, emulator, or physical device.
-
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-
-## Build and verify the code
-
+**Verify your changes**
 Before sharing changes, run the checks the repository expects:
-
 ```bash
-npx tsc --noEmit
-npm run lint
+npx tsc --noEmit   # Type-check
+npm run lint       # Lint
 ```
 
-For platform targets, use:
-
-```bash
-npm run web
-npm run ios
-npm run android
+**Project structure**
+```
+src/
+├── app/            # Expo Router file-based routes
+│   ├── (auth)/     # Authentication screens
+│   └── (private)/  # Authenticated screens
+├── components/     # UI components (Atomic Design)
+├── constants/      # Design tokens, colors, spacing
+├── hooks/          # Custom React hooks
+├── interfaces/     # TypeScript type definitions
+├── lib/            # Shared utilities and helpers
+├── runtimes/       # assistant-ui runtime setup
+├── state/          # Jotai atoms and global state
+└── tamagui/        # Tamagui theme and config
 ```
 
-## Learn more
+**Atomic Design**
 
-To learn more about developing your project with Expo, look at the following resources:
+Components follow Atomic Design, organized into three layers:
+- atoms/ — Smallest building blocks: buttons, inputs, icons.
+- molecules/ — Combinations of atoms: form fields, search bars.
+- organisms/ — Complex UI sections: chat threads, document viewers.
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+**Key libraries**
+
+- Tamagui (https://tamagui.dev/) — Cross-platform UI and theming
+- assistant-ui (https://www.assistant-ui.com/) — Chat interface primitives
+- TanStack Query (https://tanstack.com/query) — Server state and async data
+- Jotai (https://jotai.org/) — Atomic state management
+- Firebase (https://firebase.google.com/) — Authentication and backend communication
+- ElevenLabs (https://elevenlabs.io/) — Voice chat integration
 
 
 
