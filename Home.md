@@ -7,6 +7,8 @@ Welcome to the project wiki! This wiki contains the main project documentation, 
 
 - [[Design Documentation]]: Overview of the system architecture, design decisions, technologies used, and project structure.
 
+- [[Accessing & Visualising the Knowledge Graph]]: Short guide on how to inspect the internal knowledge base
+
 ## Team Processes
 - [[Publishing a release]]: Steps and conventions for preparing and publishing a new project release.
 
