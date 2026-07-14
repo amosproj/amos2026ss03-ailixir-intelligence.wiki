@@ -2,6 +2,12 @@
 
 AIlixir Intelligence transforms unstructured documents into connected, actionable knowledge. Users can upload or scan documents (e.g., medical reports, invoices), from which the system extracts domain-specific, meaningful data fields and organises them into a personalised knowledge base. An AI-powered voice/chat interface enables users to ask precise, context-aware questions and better understand their personal documents, as well as relationships and developments across their document history. At its core, the platform is designed to be domain-agnostic and configurable for a wide range of use cases.
 
+## Installation
+
+Users can install the Android APK on an emulator or a real device. On Android Studio, you can install an APK by dragging and dropping it onto the emulator screen (see [docs](https://developer.android.com/studio/run/emulator-install-add-files?hl=de#:~:text=To%20install%20an%20APK%20file,file%20onto%20the%20emulator%20screen.)).
+
+iOS apps cannot be signed right now, so they cannot be installed yet, because we do not have an Apple Developer account. Apple requires apps to be signed with an Apple-issued certificate, and developers must join the Apple Developer Program to sign and install apps on iOS devices.
+
 ## Key Screens (quick walkthrough)
 
 #### **Login/ Sign Up Screen** 
