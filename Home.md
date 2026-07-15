@@ -9,6 +9,8 @@ Welcome to the project wiki! This wiki contains the main project documentation, 
 
 - [[Accessing & Visualising the Knowledge Graph]]: Short guide on how to inspect the internal knowledge base
 
+- [[Detailed Backend Documentation]]: Guide to the in-depth backend documentation set in the main repo (`Documentation/`) — architecture diagrams, a per-file code reference, how to run/use the project, and the full API reference — with links to every file
+
 ## Team Processes
 - [[Publishing a release]]: Steps and conventions for preparing and publishing a new project release.
 
